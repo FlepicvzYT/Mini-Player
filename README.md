@@ -1,9 +1,7 @@
-# Mini-Player
-a mini spotify song player that is VERY smooth with its animations
-
-
-YOU MUST HAVE ALL OF THE FILES LISTED FOR IT TO ACTUALLY RUN, ALL OF THE PROJECT FILES
+# mini-player
 
 <div>
-  <h1>Please make sure you have all of the project folders</h1>
+  <h1>FOR WINDOWS ONLY RIGHT NOW</h1>
 </div>
+
+just run the .exe in releases and bang there you go
